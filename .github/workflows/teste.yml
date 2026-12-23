@@ -6,7 +6,7 @@ on:
       mensagem:
         description: "O que o bot vai mandar"
         required: true
-        default: " TESTE TESTE TESTE TESTE ╔══════════════════════╗\n       💜 ✦ 💜 ✦ 💜\n    𝑹𝑶𝑪𝑲𝑬𝑻 𝑳𝑬𝑨𝑮𝑼𝑬\n       🏆 𝑻𝑶𝑹𝑵𝑬𝑰𝑶 🏆\n       💜 ✦ 💜 ✦ 💜\n╚══════════════════════╝\n\n "
+        default: "╔══════════════════════╗\n       💜 ✦ 💜 ✦ 💜\n    𝑹𝑶𝑪𝑲𝑬𝑻 𝑳𝑬𝑨𝑮𝑼𝑬\n       🏆 𝑻𝑶𝑹𝑵𝑬𝑰𝑶 🏆\n       💜 ✦ 💜 ✦ 💜\n╚══════════════════════╝\n\n "
 
 jobs:
   testar:
