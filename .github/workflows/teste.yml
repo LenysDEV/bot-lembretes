@@ -7,14 +7,15 @@ on:
         description: "O que o bot vai mandar"
         required: true
         default: |
-     ╔══════════════════════╗
-     💜 ROCKET LEAGUE 💜
-     🏆 TORNEIO 🏆
-     ╚══════════════════════╝
-
-     ATENÇÃO!TESTE...
-
-     O TORNEIO ESTÁ CHEGANDO!
+          ╔══════════════════════╗
+            💜 ROCKET LEAGUE 💜
+            🏆 TORNEIO 🏆
+          ╚══════════════════════╝
+            🟣 CHEGANDO! 🟣
+          ⚽ Mostre sua habilidade
+          🚀 Rumo à vitória
+          💜 Encha o boost!
+          🔄 Perdeu? 2ª chance!
 
 jobs:
   testar:
