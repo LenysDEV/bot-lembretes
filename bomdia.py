@@ -3,7 +3,7 @@ import requests
 from urllib.parse import quote
 
 TOKEN = os.environ["DISCORD_TOKEN"]
-CHANNEL_ID = os.environ["BOMDIA_CHANNEL_ID"]   # ← agora lê a secret nova
+CHANNEL_ID = os.environ["BOMDIA_CHANNEL_ID"]
 
 with open("bomdia.txt", "r", encoding="utf-8") as f:
     texto = f.read().strip()
