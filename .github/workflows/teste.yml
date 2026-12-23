@@ -6,11 +6,15 @@ on:
       mensagem:
         description: "O que o bot vai mandar"
         required: true
-        default: "╭━━━━━━━━━━━━━━━━━━━━━━━╮
-  💜 *ROCKET LEAGUE* 💜
-  🏆 *TORNEIO* 🏆
-╰━━━━━━━━━━━━━━━━━━━━━━━╯
-"
+        default: |
+     ╔══════════════════════╗
+     💜 ROCKET LEAGUE 💜
+     🏆 TORNEIO 🏆
+     ╚══════════════════════╝
+
+     ATENÇÃO!TESTE...
+
+     O TORNEIO ESTÁ CHEGANDO!
 
 jobs:
   testar:
