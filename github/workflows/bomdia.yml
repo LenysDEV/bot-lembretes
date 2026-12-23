@@ -1,18 +1,1 @@
-name: BomDia
 
-on:
-  schedule:
-    - cron: "0 11 * * *"
-
-jobs:
-  bomdia:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install requests
-      - run: python bomdia.py
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          BOMDIA_CHANNEL_ID: ${{ secrets.BOMDIA_CHANNEL_ID }}
