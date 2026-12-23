@@ -2,18 +2,18 @@ name: Lembretes
 
 on:
   schedule:
-    - cron: "30 20 * * *"
-    - cron: "30 21 * * *"
-    - cron: "30 22 * * *"
-    - cron: "30 23 * * *"
-    - cron: "30 0 * * *"
-    - cron: "30 1 * * *"
-    - cron: "30 2 * * *"
-    - cron: "30 3 * * *"
+    - cron: "15 20 * * *"
+    - cron: "15 21 * * *"
+    - cron: "15 22 * * *"
+    - cron: "15 23 * * *"
+    - cron: "15 0 * * *"
+    - cron: "15 1 * * *"
+    - cron: "15 2 * * *"
+    - cron: "15 3 * * *"
 
 jobs:
-  torneio-17h30:
-    if: github.event.schedule == '30 20 * * *'
+  t1:
+    if: github.event.schedule == '15 20 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,13 +21,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          MENSAGEM: "╔══════════════════════╗\n       💜 ✦ 💜 ✦ 💜\n    𝑹𝑶𝑪𝑲𝑬𝑻 𝑳𝑬𝑨𝑮𝑼𝑬\n       🏆 𝑻𝑶𝑹𝑵𝑬𝑰𝑶 🏆\n       💜 ✦ 💜 ✦ 💜\n╚══════════════════════╝\n\n       ◈ 𝐀𝐓𝐄𝐍𝐂̧𝐀̃𝐎 ◈\n\n   🟣 O TORNEIO ESTÁ\n        CHEGANDO! 🟣\n\n   ⚽ MOSTRE SUA HABILIDADE\n   🚀 ACELERE RUMO À VITÓRIA\n   💜 não se esqueça de encher o boost, caso perca não desanime ainda há segunda chance!\n                                                    \"W\"\n     ✦ 💜 🏆 💜 ✦"
 
-  torneio-18h30:
-    if: github.event.schedule == '30 21 * * *'
+  t2:
+    if: github.event.schedule == '15 21 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -35,13 +31,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          MENSAGEM: "╔══════════════════════╗\n       💜 ✦ 💜 ✦ 💜\n    𝑹𝑶𝑪𝑲𝑬𝑻 𝑳𝑬𝑨𝑮𝑼𝑬\n       🏆 𝑻𝑶𝑹𝑵𝑬𝑰𝑶 🏆\n       💜 ✦ 💜 ✦ 💜\n╚══════════════════════╝\n\n       ◈ 𝐀𝐓𝐄𝐍𝐂̧𝐀̃𝐎 ◈\n\n   🟣 O TORNEIO ESTÁ\n        CHEGANDO! 🟣\n\n   ⚽ MOSTRE SUA HABILIDADE\n   🚀 ACELERE RUMO À VITÓRIA\n   💜 não se esqueça de encher o boost, caso perca não desanime ainda há segunda chance!\n                                                    \"W\"\n     ✦ 💜 🏆 💜 ✦"
 
-  torneio-19h30:
-    if: github.event.schedule == '30 22 * * *'
+  t3:
+    if: github.event.schedule == '15 22 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -49,13 +41,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          MENSAGEM: "╔══════════════════════╗\n       💜 ✦ 💜 ✦ 💜\n    𝑹𝑶𝑪𝑲𝑬𝑻 𝑳𝑬𝑨𝑮𝑼𝑬\n       🏆 𝑻𝑶𝑹𝑵𝑬𝑰𝑶 🏆\n       💜 ✦ 💜 ✦ 💜\n╚══════════════════════╝\n\n       ◈ 𝐀𝐓𝐄𝐍𝐂̧𝐀̃𝐎 ◈\n\n   🟣 O TORNEIO ESTÁ\n        CHEGANDO! 🟣\n\n   ⚽ MOSTRE SUA HABILIDADE\n   🚀 ACELERE RUMO À VITÓRIA\n   💜 não se esqueça de encher o boost, caso perca não desanime ainda há segunda chance!\n                                                    \"W\"\n     ✦ 💜 🏆 💜 ✦"
 
-  torneio-20h30:
-    if: github.event.schedule == '30 23 * * *'
+  t4:
+    if: github.event.schedule == '15 23 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -63,13 +51,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          MENSAGEM: "╔══════════════════════╗\n       💜 ✦ 💜 ✦ 💜\n    𝑹𝑶𝑪𝑲𝑬𝑻 𝑳𝑬𝑨𝑮𝑼𝑬\n       🏆 𝑻𝑶𝑹𝑵𝑬𝑰𝑶 🏆\n       💜 ✦ 💜 ✦ 💜\n╚══════════════════════╝\n\n       ◈ 𝐀𝐓𝐄𝐍𝐂̧𝐀̃𝐎 ◈\n\n   🟣 O TORNEIO ESTÁ\n        CHEGANDO! 🟣\n\n   ⚽ MOSTRE SUA HABILIDADE\n   🚀 ACELERE RUMO À VITÓRIA\n   💜 não se esqueça de encher o boost, caso perca não desanime ainda há segunda chance!\n                                                    \"W\"\n     ✦ 💜 🏆 💜 ✦"
 
-  torneio-21h30:
-    if: github.event.schedule == '30 0 * * *'
+  t5:
+    if: github.event.schedule == '15 0 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -77,13 +61,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          MENSAGEM: "╔══════════════════════╗\n       💜 ✦ 💜 ✦ 💜\n    𝑹𝑶𝑪𝑲𝑬𝑻 𝑳𝑬𝑨𝑮𝑼𝑬\n       🏆 𝑻𝑶𝑹𝑵𝑬𝑰𝑶 🏆\n       💜 ✦ 💜 ✦ 💜\n╚══════════════════════╝\n\n       ◈ 𝐀𝐓𝐄𝐍𝐂̧𝐀̃𝐎 ◈\n\n   🟣 O TORNEIO ESTÁ\n        CHEGANDO! 🟣\n\n   ⚽ MOSTRE SUA HABILIDADE\n   🚀 ACELERE RUMO À VITÓRIA\n   💜 não se esqueça de encher o boost, caso perca não desanime ainda há segunda chance!\n                                                    \"W\"\n     ✦ 💜 🏆 💜 ✦"
 
-  torneio-22h30:
-    if: github.event.schedule == '30 1 * * *'
+  t6:
+    if: github.event.schedule == '15 1 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -91,13 +71,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          MENSAGEM: "╔══════════════════════╗\n       💜 ✦ 💜 ✦ 💜\n    𝑹𝑶𝑪𝑲𝑬𝑻 𝑳𝑬𝑨𝑮𝑼𝑬\n       🏆 𝑻𝑶𝑹𝑵𝑬𝑰𝑶 🏆\n       💜 ✦ 💜 ✦ 💜\n╚══════════════════════╝\n\n       ◈ 𝐀𝐓𝐄𝐍𝐂̧𝐀̃𝐎 ◈\n\n   🟣 O TORNEIO ESTÁ\n        CHEGANDO! 🟣\n\n   ⚽ MOSTRE SUA HABILIDADE\n   🚀 ACELERE RUMO À VITÓRIA\n   💜 não se esqueça de encher o boost, caso perca não desanime ainda há segunda chance!\n                                                    \"W\"\n     ✦ 💜 🏆 💜 ✦"
 
-  torneio-23h30:
-    if: github.event.schedule == '30 2 * * *'
+  t7:
+    if: github.event.schedule == '15 2 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -105,13 +81,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          MENSAGEM: "╔══════════════════════╗\n       💜 ✦ 💜 ✦ 💜\n    𝑹𝑶𝑪𝑲𝑬𝑻 𝑳𝑬𝑨𝑮𝑼𝑬\n       🏆 𝑻𝑶𝑹𝑵𝑬𝑰𝑶 🏆\n       💜 ✦ 💜 ✦ 💜\n╚══════════════════════╝\n\n       ◈ 𝐀𝐓𝐄𝐍𝐂̧𝐀̃𝐎 ◈\n\n   🟣 O TORNEIO ESTÁ\n        CHEGANDO! 🟣\n\n   ⚽ MOSTRE SUA HABILIDADE\n   🚀 ACELERE RUMO À VITÓRIA\n   💜 não se esqueça de encher o boost, caso perca não desanime ainda há segunda chance!\n                                                    \"W\"\n     ✦ 💜 🏆 💜 ✦"
 
-  torneio-00h30:
-    if: github.event.schedule == '30 3 * * *'
+  t8:
+    if: github.event.schedule == '15 3 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -119,7 +91,3 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          MENSAGEM: "╔══════════════════════╗\n       💜 ✦ 💜 ✦ 💜\n    𝑹𝑶𝑪𝑲𝑬𝑻 𝑳𝑬𝑨𝑮𝑼𝑬\n       🏆 𝑻𝑶𝑹𝑵𝑬𝑰𝑶 🏆\n       💜 ✦ 💜 ✦ 💜\n╚══════════════════════╝\n\n       ◈ 𝐀𝐓𝐄𝐍𝐂̧𝐀̃𝐎 ◈\n\n   🟣 O TORNEIO ESTÁ\n        CHEGANDO! 🟣\n\n   ⚽ MOSTRE SUA HABILIDADE\n   🚀 ACELERE RUMO À VITÓRIA\n   💜 não se esqueça de encher o boost, caso perca não desanime ainda há segunda chance!\n                                                    \"W\"\n     ✦ 💜 🏆 💜 ✦"
