@@ -1,0 +1,50 @@
+name: Lembretes
+
+on:
+  schedule:
+    - cron: "0 11 * * *"
+    - cron: "50 18 * * *"
+    - cron: "0 23 * * *"
+
+jobs:
+  bom-dia:
+    if: github.event.schedule == '0 11 * * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          MENSAGEM: "BOM DIA GAMERS!"
+
+  torneio:
+    if: github.event.schedule == '50 18 * * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          MENSAGEM: "Torneio 2v2 em 10 minutos!"
+
+  boa-noite:
+    if: github.event.schedule == '0 23 * * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          MENSAGEM: "OTIMA NOITE PARA JOGAR!"
