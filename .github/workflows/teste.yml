@@ -2,11 +2,6 @@ name: Teste
 
 on:
   workflow_dispatch:
-    inputs:
-      mensagem:
-        description: "O que o bot vai mandar"
-        required: true
-        default: "🏆 TORNEIO ROCKET LEAGUE 🏆\n\n🟣 CHEGANDO!\n⚽ Mostre sua habilidade\n🚀 Rumo à vitória\n💜 Encha o boost\n🔄 Perdeu? 2ª chance!"
 
 jobs:
   testar:
@@ -17,7 +12,3 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
-        env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          MENSAGEM: ${{ github.event.inputs.mensagem }}
