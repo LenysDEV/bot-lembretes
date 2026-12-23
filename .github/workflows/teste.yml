@@ -6,16 +6,7 @@ on:
       mensagem:
         description: "O que o bot vai mandar"
         required: true
-        default: |
-          ╔══════════════════════╗
-            💜 ROCKET LEAGUE 💜
-            🏆 TORNEIO 🏆
-          ╚══════════════════════╝
-            🟣 CHEGANDO! 🟣
-          ⚽ Mostre sua habilidade
-          🚀 Rumo à vitória
-          💜 Encha o boost!
-          🔄 Perdeu? 2ª chance!
+        default: "╔══════════════════════╗\n  💜 ROCKET LEAGUE 💜\n  🏆 TORNEIO 🏆\n╚══════════════════════╝\n  🟣 CHEGANDO! 🟣\n⚽ Mostre sua habilidade\n🚀 Rumo à vitória\n💜 Encha o boost!\n🔄 Perdeu? 2ª chance!"
 
 jobs:
   testar:
