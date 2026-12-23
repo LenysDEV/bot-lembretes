@@ -21,6 +21,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
 
   t2:
     if: github.event.schedule == '15 21 * * *'
@@ -31,6 +34,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
 
   t3:
     if: github.event.schedule == '15 22 * * *'
@@ -41,6 +47,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
 
   t4:
     if: github.event.schedule == '15 23 * * *'
@@ -51,6 +60,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
 
   t5:
     if: github.event.schedule == '15 0 * * *'
@@ -61,6 +73,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
 
   t6:
     if: github.event.schedule == '15 1 * * *'
@@ -71,6 +86,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
 
   t7:
     if: github.event.schedule == '15 2 * * *'
@@ -81,6 +99,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
 
   t8:
     if: github.event.schedule == '15 3 * * *'
@@ -91,3 +112,6 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
