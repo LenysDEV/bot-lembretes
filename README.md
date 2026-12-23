@@ -1,1 +1,1 @@
-# bot-lembretes
+# bot-discord-notifications
