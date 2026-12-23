@@ -1,0 +1,23 @@
+name: Teste
+
+on:
+  workflow_dispatch:
+    inputs:
+      mensagem:
+        description: "O que o bot vai mandar"
+        required: true
+        default: "🔥 TESTE do bot na nuvem: funcionando 24/7!"
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python enviar.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          MENSAGEM: ${{ github.event.inputs.mensagem }}
