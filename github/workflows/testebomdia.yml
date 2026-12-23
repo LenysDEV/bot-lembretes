@@ -14,4 +14,4 @@ jobs:
       - run: python bomdia.py
         env:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          BOMDIA_CHANNEL_ID: ${{ secrets.BOMDIA_CHANNEL_ID }}
