@@ -15,7 +15,7 @@ r = requests.post(url, headers=headers, json={"content": texto})
 r.raise_for_status()
 msg_id = r.json()["id"]
 
-for emoji in ["🟢", "🔴"]:
+for emoji in ["🇱", "🇪", "🇳", "🇾", "🇸"]:
     requests.put(f"{url}/{msg_id}/reactions/{quote(emoji)}/@me", headers=headers)
 
-print("Bom dia enviado no canal certo com botões 🟢🔴!")
+print("Bom dia enviado com botoes LENYS!")
