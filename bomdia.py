@@ -1,6 +1,7 @@
 import os
 import requests
 from urllib.parse import quote
+import time
 
 TOKEN = os.environ["DISCORD_TOKEN"]
 CHANNEL_ID = os.environ["BOMDIA_CHANNEL_ID"]
@@ -17,5 +18,6 @@ msg_id = r.json()["id"]
 
 for emoji in ["🇱", "🇪", "🇳", "🇾", "🇸"]:
     requests.put(f"{url}/{msg_id}/reactions/{quote(emoji)}/@me", headers=headers)
+    time.sleep(0.5)  # Espera meio segundo entre cada reação
 
 print("Bom dia enviado com botoes LENYS!")
