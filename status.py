@@ -9,6 +9,7 @@ CHANNEL_ID = os.environ["STATUS_CHANNEL_ID"]
 tz = ZoneInfo("America/Sao_Paulo")
 agora = datetime.now(tz)
 
+# Calcula o próximo horário (9h, 15h ou 23h)
 horarios = [9, 15, 23]
 proximo = None
 for h in horarios:
@@ -19,18 +20,12 @@ for h in horarios:
 if proximo is None:
     proximo = (agora + timedelta(days=1)).replace(hour=9, minute=0, second=0, microsecond=0)
 
-texto = (
-    "# 🟢 STATUS DO BOT 🟢\n\n"
-    "━━━━━━━━━━━━━━━━━━━━━━\n"
-    "**Status:** ONLINE\n"
-    "**Erros:** 0\n"
-    "━━━━━━━━━━━━━━━━━━━━━━\n\n"
-    f"🕐 **Última execução:** {agora.strftime('%d/%m/%Y às %H:%M')}\n"
-    f"📅 **Próximo anúncio:** {proximo.strftime('%H:%M')}\n"
-    "📊 **Canais ativos:** 2 (boas-vindas + torneios)\n\n"
-    "💜 Bot Lenynho operando normalmente\n"
-    "@everyone"
-)
+# Lê o txt e substitui as horas
+with open("status.txt", "r", encoding="utf-8") as f:
+    texto = f.read().strip()
+
+texto = texto.replace("{ultima_execucao}", agora.strftime('%d/%m/%Y às %H:%M'))
+texto = texto.replace("{proximo_anuncio}", proximo.strftime('%H:%M'))
 
 url = f"https://discord.com/api/v10/channels/{CHANNEL_ID}/messages"
 headers = {"Authorization": f"Bot {TOKEN}"}
